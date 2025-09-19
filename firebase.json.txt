@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "bright",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
